@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>RAWRRRR!</title>
+		<link rel="stylesheet" href="style.css"> 
+	</head>
+	<body>
+		<h1>Dinosaur Game!</h1>
+		<canvas id="game" height="200" width="800"></canvas>
+		<p class="controls">Press Space / W / ↑ to start, hold ↓ / S / Shift to duck</p>
+
+		<!-- JavaScript order matters -->
+		<script src="js/helpers.js"></script>
+		<script src="js/objects/game-object.js"></script>
+		<script src="js/objects/background.js"></script>
+		<script src="js/objects/cactus.js"></script>
+		<script src="js/objects/dinosaur.js"></script>
+		<script src="js/objects/bird.js"></script>
+		<script src="js/objects/score.js"></script>
+		<script src="js/game.js"></script>
+		
+		<script>
+			window.game = new Game({
+				el: document.getElementById("game")
+			});
+
+			// Optional: spawn a test bird immediately to confirm drawing works
+			// window.game.birds.push(new Bird({
+			// 	context: game.context,
+			// 	left: game.canvas.width + 200,
+			// 	bottom: game.canvas.height - 90,
+			// 	colour: "#444"
+			// }));
+		</script>
+	</body>
+</html>
